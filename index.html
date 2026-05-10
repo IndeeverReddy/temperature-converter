@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  
+  <div class="card">
+    
+    <h1>🌡 Temperature Converter</h1>
+    <p class="subtitle">Convert Celsius & Fahrenheit instantly</p>
+
+    <div class="box">
+      <label>Enter Temperature</label>
+      <input type="number" id="degrees" placeholder="Enter value">
+    </div>
+
+    <div class="box">
+      <label>Select Unit</label>
+      <select id="type">
+        <option value="celsius">Celsius → Fahrenheit</option>
+        <option value="fahrenheit">Fahrenheit → Celsius</option>
+      </select>
+    </div>
+
+    <button onclick="convertTemp()">Convert</button>
+
+    <div class="result-box">
+      <h3>Converted Value</h3>
+      <p id="output">--</p>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
